@@ -1,1 +1,1 @@
-Web Frontend (React/Redux) ---> Node.js/Express Backend ---> Firebase DB ---> Firebase Deployment
+Web Frontend (React/Redux) ---> Firebase Deployment + DB
