@@ -1,1 +1,1 @@
-.
+follow these rules: https://github.com/ghengeveld/react-redux-styleguide
