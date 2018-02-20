@@ -1,1 +1,1 @@
-.
+follow this guide: https://git-scm.com/book/gr/v2/Distributed-Git-Contributing-to-a-Project
