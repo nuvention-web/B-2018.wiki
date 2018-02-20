@@ -1,1 +1,1 @@
-Web Frontend (Angular) ---> Firebase Deployment + DB
+Web Frontend (React/Redux) ---> Firebase Deployment + DB
