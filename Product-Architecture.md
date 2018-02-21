@@ -1,1 +1,1 @@
-[[https://github.com/nuvention-web/B-2018/blob/master/img/schematic.png|alt=schematic]]
+[[https://github.com/nuvention-web/B-2018/blob/master/schematic.png|alt=schematic]]
