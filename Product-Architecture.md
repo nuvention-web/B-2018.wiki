@@ -1,1 +1,1 @@
-Web Frontend (React/Redux) ---> Firebase Deployment + DB
+[[https://github.com/nuvention-web/B-2018/blob/master/img/schematic.png|alt=schematic]]
